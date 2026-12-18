@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市游戏工坊 · City Game Builder"
+  short_description: "参考永年实机画面，把真实街区和当地产业做成可玩的三维城市游戏"
+  default_prompt: "用 $city-game-builder 在我指定的城市选一条有代表性的街，按真实路网和本地行业做出第一单，并从玩家入口验证往返和结算。"
