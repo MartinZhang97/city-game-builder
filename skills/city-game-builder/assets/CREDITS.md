@@ -1,6 +1,6 @@
 # 永年实机截图
 
-三张原图来自《重生之我在永年送螺丝》的像素永年版本，分别展示老商城送货、广府古城和建筑修缮。图中商户、订单和数值含游戏设定。截图供本技能展示和学习参考，权利归各自权利人。技能的 MIT 许可不涵盖截图、原游戏、模型或地图数据。
+图库收录《重生之我在永年送螺丝》像素永年版本的 17 张实机原图。广府古城 14 张，涵盖城门、街巷、院落、茶楼、水岸和夜市。老商城 3 张，展示送货、建筑修缮和玩家进店前的街景。图中商户、订单和数值含游戏设定。截图供本技能展示和学习参考，权利归各自权利人。技能的 MIT 许可不涵盖截图、原游戏、模型或地图数据。
 
 - 路网及相关地理数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（[ODbL](https://opendatacommons.org/licenses/odbl/1-0/)）。
 - 建筑轮廓 © [Overture Maps Foundation 及贡献者](https://docs.overturemaps.org/attribution/) 与 [East Asian Buildings](https://doi.org/10.5281/zenodo.8174931)。建筑高度部分按 Wanben Wu 的 [CNBH 2020](https://doi.org/10.5281/zenodo.7923866)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）加权估算。
