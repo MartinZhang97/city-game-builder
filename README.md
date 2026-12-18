@@ -32,7 +32,7 @@
 | :--: | :--: |
 | ![玩家从阳明门下层向城内走](skills/city-game-builder/assets/gf-under-gate.png) | ![玩家沿四门环行步道穿过南门上层](skills/city-game-builder/assets/gf-city-wall.png) |
 | **步行去广平府署** | **甘露寺大雄宝殿** |
-| ![府前广场的红灯笼和步行导航](skills/city-game-builder/assets/gf-prefecture.png) | ![金色屋面与两侧回廊](skills/city-game-builder/assets/gf-ganlu.jpg) |
+| ![府前广场的红灯笼和步行导航](skills/city-game-builder/assets/gf-prefecture.png) | [<img src="skills/city-game-builder/assets/gf-ganlu.jpg" alt="金色屋面与两侧回廊" width="1280">](skills/city-game-builder/assets/gf-ganlu.jpg) |
 
 ### 去十字街喝茶，再到水边走走
 
