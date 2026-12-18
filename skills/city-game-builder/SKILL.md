@@ -7,13 +7,20 @@ description: 将真实城市、区县或街区做成可步行、驾驶、接单�
 
 先让玩家在目标城市真实的一条街上，靠当地的一门生意赚到第一笔钱。随后再扩展街区和职业。
 
-## 先看三张永年实机图
+## 按需查看永年实机图
 
 只用图片理解比例、玩法和界面。新城市的路网、地标、招牌和行业都要重新核对。
 
 - [老商城送货](assets/street.png)　货车占画面下方，前方能看清路口、目的地和店门。任务、距离和交互键始终可读。
 - [广府古城](assets/guangfu.jpg)　城墙、桥头、街巷与水面互相约束。先定入口和朝向，再做建筑细节。
 - [门面修缮](assets/facade.jpg)　同一排房屋可以分成多个开间，每间独立换招牌、颜色、雨棚和灯光。
+
+按设计问题选看对应画面，避免一次加载所有截图。
+
+- **城门与分层**　对照[阳明门](assets/gf-south-gate.jpg)、[下层门洞](assets/gf-under-gate.png)与[上层木廊](assets/gf-city-wall.png)，确认步道高度和人物所处楼层。
+- **商街与进店**　从[中大街](assets/gf-main-street.jpg)看招牌密度。对照[茶楼门外](assets/gf-teahouse.png)和[店内](assets/gf-teahouse-inside.png)，检查出入位置与视角。
+- **地标与水岸**　比较[广平府署](assets/gf-prefecture.png)与[甘露寺](assets/gf-ganlu.jpg)的入口和屋顶。看[水街](assets/gf-water-street.jpg)和[弘济桥](assets/gf-hongji-bridge.jpg)如何衔接水面与街道。
+- **昼夜变化**　对照东瓮城的[白天](assets/gf-east-gate.jpg)和[夜晚](assets/gf-east-dusk.jpg)，再看[府衙市集](assets/gf-night-market.jpg)和[老商城](assets/market-evening.jpg)如何用灯笼与招牌标出摊位和店门。
 
 ## 动手做一条街
 
